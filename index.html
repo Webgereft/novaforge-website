@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080914">
+  <meta name="description" content="NovaForge is an independent game studio building unforgettable worlds and player-first experiences.">
+  <title>NovaForge — Worlds Beyond Limits</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080914;--panel:#111326;--text:#f4f3ff;--muted:#a5a6c2;--purple:#9b6cff;--cyan:#54e6e2;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 5%,rgba(107,65,194,.2),transparent 35%),radial-gradient(ellipse at 10% 45%,rgba(37,175,186,.1),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:900;letter-spacing:.13em;font-size:1.1rem}.brand span{color:var(--cyan)}.links{display:flex;gap:28px;color:var(--muted);font-size:.92rem}.links a:hover{color:white}
+    .hero{min-height:670px;display:grid;align-items:center;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(155,108,255,.25);border-radius:50%;right:5%;top:12%;box-shadow:0 0 90px rgba(155,108,255,.12),inset 0 0 80px rgba(84,230,226,.06);pointer-events:none}.hero-inner{position:relative;z-index:1;max-width:720px;padding:90px 0}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}.hero h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.98;letter-spacing:-.065em;margin:22px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#bca1ff 55%,#5de5e0);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:590px;color:var(--muted);font-size:1.13rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;padding:13px 21px;border-radius:8px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#8b5cf6,#4acdcf);color:#080914;border:0}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+    section{padding:94px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;letter-spacing:-.04em;margin:10px 0}.section-head p,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:16px;padding:27px;min-height:210px}.card .symbol{font-size:1.6rem;color:var(--cyan)}.card h3{margin:12px 0 6px}.card p{margin:0;color:var(--muted)}.band{border-block:1px solid var(--line);background:rgba(255,255,255,.025)}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.orb{min-height:300px;border-radius:22px;border:1px solid rgba(155,108,255,.25);background:radial-gradient(circle at 50% 50%,rgba(155,108,255,.28),transparent 45%),linear-gradient(135deg,#14132c,#0b1824);display:grid;place-items:center}.orb span{font-size:5rem;filter:drop-shadow(0 0 25px #9b6cff)}.tag{display:inline-block;border:1px solid rgba(84,230,226,.3);color:var(--cyan);border-radius:99px;padding:5px 11px;font-size:.75rem;margin:5px 5px 0 0}.cta{border:1px solid rgba(155,108,255,.28);background:linear-gradient(120deg,rgba(155,108,255,.13),rgba(84,230,226,.07));border-radius:20px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:2rem;margin:0 0 8px}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.links{gap:13px;font-size:.8rem}.hero{min-height:570px}.hero:after{right:-220px;opacity:.65}.grid,.split{grid-template-columns:1fr}.cta{display:block}.cta .btn{margin-top:20px}section{padding:70px 0}}@media(max-width:480px){.links a:nth-child(2),.links a:nth-child(3){display:none}.wrap{width:min(100% - 30px,1120px)}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">NOVA<span>FORGE</span></a>
+    <nav class="links" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#games">Games</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero" id="home"><div class="hero-inner">
+      <div class="eyebrow">Independent game development studio</div>
+      <h1>Worlds<br><span class="gradient">Beyond Limits.</span></h1>
+      <p class="lead">We build bold interactive experiences, unforgettable worlds, and games that bring players together. The next great adventure starts here.</p>
+      <div class="actions"><a class="btn primary" href="#games">Explore our vision ↗</a><a class="btn" href="#contact">Work with us</a></div>
+    </div></section>
+    <section class="band" id="studio"><div class="wrap split">
+      <div><div class="eyebrow">Who we are</div><div class="section-head"><h2>Built on imagination.<br>Driven by play.</h2><p>NovaForge is a creative game studio focused on meaningful gameplay, striking worlds, and thoughtful technology. We turn ambitious ideas into experiences worth remembering.</p></div><span class="tag">Creative vision</span><span class="tag">Player-first design</span><span class="tag">Next-gen worlds</span></div>
+      <div class="orb" aria-label="Abstract glowing NovaForge emblem"><span>✦</span></div>
+    </div></section>
+    <section class="wrap" id="games"><div class="section-head"><div class="eyebrow">What we create</div><h2>Ideas forged into experiences.</h2><p>From the first sketch to the final moment of play, every detail has a purpose.</p></div>
+      <div class="grid"><article class="card"><div class="symbol">◈</div><h3>Immersive Worlds</h3><p>Distinctive settings filled with atmosphere, discovery, and stories waiting to unfold.</p></article><article class="card"><div class="symbol">⌁</div><h3>Meaningful Gameplay</h3><p>Responsive mechanics and memorable systems designed around the joy of playing.</p></article><article class="card"><div class="symbol">✧</div><h3>Technical Craft</h3><p>Modern tools and creative problem-solving in service of ambitious ideas.</p></article></div>
+    </section>
+    <section class="band" id="careers"><div class="wrap split"><div><div class="eyebrow">Join the forge</div><h2 style="font-size:clamp(2rem,5vw,3.2rem);line-height:1.1">Make something<br><span class="gradient">extraordinary.</span></h2><p class="muted">Great games come from curious minds and collaborative teams. If you love building, experimenting, and pushing ideas forward, we'd love to hear from you.</p><a class="btn" href="mailto:webgereft@gmail.com?subject=NovaForge%20Careers">Get in touch ↗</a></div><div class="card"><div class="symbol">＋</div><h3>Open collaboration</h3><p>Tell us what you do, what inspires you, and what you'd love to create together.</p></div></div></section>
+    <section class="wrap" id="contact"><div class="cta"><div><div class="eyebrow">Have an idea?</div><h2>Let's build what's next.</h2><p class="muted">Have a game concept or want to collaborate with NovaForge?</p></div><a class="btn primary" href="mailto:webgereft@gmail.com?subject=NovaForge%20Project%20Inquiry">Start a conversation ↗</a></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> NovaForge Studio. All rights reserved.</span><span>Forging worlds beyond limits.</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
